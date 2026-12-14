@@ -1,0 +1,47 @@
+h1{
+  background-color: blue;
+  color: #f2f2f2;
+  padding: 50px;
+}
+
+
+
+.input-field{
+  display: block;
+}
+
+body {
+  background: #f2f2f2;
+  font-family: Arial;
+}
+
+.container {
+  text-align: center;
+}
+
+input {
+  padding: 10px;
+  margin: 8px;
+}
+
+button {
+  padding: 10px;
+  background: blue;
+  color: white;
+  border: none;
+  margin: 5px;
+  border-radius: 10px;
+}
+
+.contacts {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.card {
+  background: white;
+  padding: 10px;
+  width: 200px;
+  border-radius: 10px;
+}
